@@ -220,7 +220,7 @@ export const siteConfig: SiteConfig = {
   keywords: ['KainkaryaSRI', 'Kainkaryalayam', 'Srimaan Trust', 'Kainkaryam', 'Chennai'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
+  social: [{ label: '', href: '' }],
   ein: '',
   phone: { display: '', tel: '' },
   // City only, as the site itself gives it ("Chennai Kainkaryalayam").
@@ -246,7 +246,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['email', 'phone', 'guidestar', 'social', 'team', 'donationUrl', 'volunteerUrl'],
+  pending: ['email', 'phone', 'guidestar', 'team', 'donationUrl', 'volunteerUrl'],
 }
 
 function configuredBasePath(): string {
